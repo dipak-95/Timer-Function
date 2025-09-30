@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inspirational Quotes</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Inspirational Quotes</h1>
+      <p class="subtitle">Words to motivate and inspire</p>
+    </header>
+    
+    <div class="quote-counter">Quote <span id="currentQuote">1</span> of <span id="totalQuotes">20</span></div>
+    
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+    
+    <div class="card-container">
+      <div class="card" id="quoteCard">
+        <div class="card-front">
+          <div class="quote" id="quoteText">Click Start to Begin</div>
+          <div class="author" id="quoteAuthor">- Unknown</div>
+        </div>
+        <div class="card-back">
+          <div class="quote" id="quoteMeaning">Meaning will appear here</div>
+          <div class="author">Interpretation</div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="timer-container">
+      <i class="fas fa-clock"></i>
+      <div class="timer" id="counter">5</div>
+      <span>seconds until next quote</span>
+    </div>
+    
+    <div class="controls">
+      <button class="btn btn-primary" id="startBtn">
+        <i class="fas fa-play"></i> Start
+      </button>
+      <button class="btn btn-primary" id="stopBtn">
+        <i class="fas fa-pause"></i> Stop
+      </button>
+      <button class="btn btn-secondary" id="flipBtn">
+        <i class="fas fa-sync-alt"></i> Flip Card
+      </button>
+      <button class="btn btn-secondary" id="prevBtn">
+        <i class="fas fa-arrow-left"></i> Previous
+      </button>
+      <button class="btn btn-secondary" id="nextBtn">
+        <i class="fas fa-arrow-right"></i> Next
+      </button>
+    </div>
+  </div>
+
+  <script src="sript.js">
+   
+  </script>
+</body>
+</html>
